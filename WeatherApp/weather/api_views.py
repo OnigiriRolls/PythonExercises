@@ -21,7 +21,6 @@ def get_temperatures_view(request):
     except ValueError as error:
         return JsonResponse({"api_error": str(error)}, status=400)
     except Exception as ex:
-        print(ex)
         return JsonResponse(
             {"api_error": ("Could not retrieve weather data. Please try again.")},
             status=500,
