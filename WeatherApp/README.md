@@ -15,7 +15,7 @@ WeatherApp is a Django web application where registered users can fetch the curr
 
 ## Technologies
 
-- Python 3.12, Django 6.1.2
+- Python 3.12, Django 6.1.4
 - MySQL 8.4 via `mysqlclient`
 - Weatherbit Current Weather API
 - HTML, CSS, vanilla JavaScript
