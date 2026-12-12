@@ -31,7 +31,10 @@ The application requires MySQL. Configure these environment variables (read in `
 - `DB_HOST`
 - `DB_PORT`
 - `WEATHERBIT_API_KEY`
+- `WEATHERBIT_API_URL`
 - `DB_ROOT_PASSWORD`
+- `DJANGO_SECRET_KEY`
+- `DJANGO_DEBUG`
 
 ### Option 1: Docker Compose
 
@@ -43,6 +46,8 @@ DB_USER=weather_user
 DB_PASSWORD=change-me
 DB_ROOT_PASSWORD=change-me-too
 WEATHERBIT_API_KEY=your-weatherbit-api-key
+WEATHERBIT_API_URL=weatherbit-url
+DJANGO_SECRET_KEY=your-django-key
 ```
 
 Then start the stack and apply migrations:
